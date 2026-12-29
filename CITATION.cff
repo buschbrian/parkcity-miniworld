@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please credit it as below and link the repository."
+title: "Winter Park City"
+type: software
+authors:
+  - family-names: Busch
+    given-names: Brian
+abstract: "A winter-painted, isometric-style tile map of Park City, Utah, following the Mini World workflow."
+url: "https://parkcity-miniworld.pages.dev"
+repository-code: "https://github.com/buschbrian/parkcity-miniworld"
+license: Apache-2.0
