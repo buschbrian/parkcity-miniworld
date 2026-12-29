@@ -58,3 +58,14 @@ cd deploy && wrangler pages deploy --project-name parkcity-miniworld --branch ma
 ## Terms and attribution
 
 Google's Map Tiles API terms restrict caching and storing Google content and making derivative works from it. `renders/`, `heights/`, `painted/`, `stitched/`, `tiles/`, `style/`, and `.env` are gitignored and stay local. The viewer displays Google and OpenStreetMap attribution.
+
+## Credit and license
+
+The code and text in this repository are under the [Apache License 2.0](LICENSE). If you share them, keep the copyright
+lines, pass on the license and the credit in [NOTICE](NOTICE), and mark the files you changed. Please also put a credit
+where people will see it, such as the map's attribution line:
+
+> Adapted from Winter Park City by Brian Busch, https://github.com/buschbrian/parkcity-miniworld
+
+The license does not cover the painted tiles, Google's 3D tiles, OpenStreetMap data or Leaflet. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). To cite this project, use [CITATION.cff](CITATION.cff).
